@@ -1,0 +1,10 @@
+{
+  "name": "aistudio-to-vercel-skills",
+  "description": "Google AI Studio からエクスポートされたアプレットを Vercel にデプロイするためのスキル集",
+  "version": "1.0.0",
+  "author": {
+    "name": "your-github-username"
+  },
+  "license": "MIT",
+  "keywords": ["ai-studio", "vercel", "firebase", "nextjs", "deployment", "gcp"]
+}

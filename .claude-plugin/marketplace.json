@@ -1,0 +1,24 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "aistudio-to-vercel-skills",
+  "description": "Google AI Studio からエクスポートされたアプレットを Vercel にデプロイするためのスキル集",
+  "owner": {
+    "name": "your-github-username"
+  },
+  "plugins": [
+    {
+      "name": "aistudio-to-vercel",
+      "description": "AI Studio export to Vercel deployment skills",
+      "source": "./",
+      "skills": [
+        "./skills/ai-studio-export",
+        "./skills/firebase-auth-domain",
+        "./skills/gcp-project-identification",
+        "./skills/vercel-deploy",
+        "./skills/vercel-env",
+        "./skills/vercel-link",
+        "./skills/vercel-nextjs-config"
+      ]
+    }
+  ]
+}
