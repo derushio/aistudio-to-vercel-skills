@@ -17,13 +17,13 @@ Google AI Studio からエクスポートされたアプレットを Vercel に�
 ## インストール方法
 
 ```bash
-npx skills add https://github.com/<your-username>/aistudio-to-vercel-skills
+npx skills add https://github.com/derushio/aistudio-to-vercel-skills
 ```
 
 または、リポジトリをクローンしてローカルからインストール:
 
 ```bash
-git clone https://github.com/<your-username>/aistudio-to-vercel-skills
+git clone https://github.com/derushio/aistudio-to-vercel-skills
 npx skills add ./aistudio-to-vercel-skills
 ```
 
